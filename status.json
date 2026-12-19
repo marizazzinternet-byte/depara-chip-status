@@ -86,38 +86,39 @@
     "base_chegou": false,
     "lembrete_enviado_em": "2026-12-04T20:13:15.570Z"
   },
-  "atualizado_em": "2026-12-18T16:50:44.910Z",
+  "atualizado_em": "2026-12-19T15:41:19.277Z",
   "ultima_rodada": {
-    "data": "2026-12-18T16:50:44.909Z",
-    "sucesso": false,
-    "etapa_falha": "Nao consegui buscar os dados do RBX/TelOS",
-    "run_url": "https://github.com/marizazzinternet-byte/depara-chip-surf/actions/runs/50339601310"
+    "data": "2026-12-19T15:41:19.277Z",
+    "sucesso": true,
+    "etapa_falha": null,
+    "run_url": "https://github.com/marizazzinternet-byte/depara-chip-surf/actions/runs/50506121787"
   },
   "correcoes": {
     "comparado_com_rodada_anterior": true,
-    "resolvidos": [],
-    "novos": [
+    "resolvidos": [
       {
         "categoria": "Fila de cancelamento manual",
         "quantidade": 1,
-        "de": 57,
-        "para": 58
-      },
+        "de": 58,
+        "para": 57
+      }
+    ],
+    "novos": [
       {
         "categoria": "Aguardando atualizacao da Surf",
-        "quantidade": 9,
-        "de": 578,
-        "para": 587
+        "quantidade": 121,
+        "de": 587,
+        "para": 708
       }
     ]
   },
   "categorias": {
     "problema_real_sem_rbx": 13,
-    "fila_cancelamento_manual": 58,
+    "fila_cancelamento_manual": 57,
     "so_no_rbx": 24,
     "sem_campo_complementar": 1,
     "resolvidos_telefone": 60,
-    "aguardando_atualizacao_surf": 587,
+    "aguardando_atualizacao_surf": 708,
     "trocas_titularidade": 0,
     "chips_duplicados": 0,
     "portout_sem_cancelamento": 0
