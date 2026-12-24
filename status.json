@@ -86,38 +86,39 @@
     "base_chegou": false,
     "lembrete_enviado_em": "2026-12-04T20:13:15.570Z"
   },
-  "atualizado_em": "2026-12-23T17:42:09.893Z",
+  "atualizado_em": "2026-12-24T17:31:47.064Z",
   "ultima_rodada": {
-    "data": "2026-12-23T17:42:09.892Z",
-    "sucesso": false,
-    "etapa_falha": "O processamento do depara falhou",
-    "run_url": "https://github.com/marizazzinternet-byte/depara-chip-surf/actions/runs/51397320451"
+    "data": "2026-12-24T17:31:47.064Z",
+    "sucesso": true,
+    "etapa_falha": null,
+    "run_url": "https://github.com/marizazzinternet-byte/depara-chip-surf/actions/runs/51634827806"
   },
   "correcoes": {
     "comparado_com_rodada_anterior": true,
     "resolvidos": [
       {
         "categoria": "Fila de cancelamento manual",
-        "quantidade": 4,
-        "de": 64,
-        "para": 60
-      },
-      {
-        "categoria": "Aguardando atualizacao da Surf",
-        "quantidade": 7,
-        "de": 724,
-        "para": 717
+        "quantidade": 2,
+        "de": 60,
+        "para": 58
       }
     ],
-    "novos": []
+    "novos": [
+      {
+        "categoria": "Aguardando atualizacao da Surf",
+        "quantidade": 10,
+        "de": 717,
+        "para": 727
+      }
+    ]
   },
   "categorias": {
     "problema_real_sem_rbx": 13,
-    "fila_cancelamento_manual": 60,
+    "fila_cancelamento_manual": 58,
     "so_no_rbx": 24,
     "sem_campo_complementar": 1,
     "resolvidos_telefone": 60,
-    "aguardando_atualizacao_surf": 717,
+    "aguardando_atualizacao_surf": 727,
     "trocas_titularidade": 0,
     "chips_duplicados": 0,
     "portout_sem_cancelamento": 0
