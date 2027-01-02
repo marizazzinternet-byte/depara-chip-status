@@ -86,12 +86,12 @@
     "base_chegou": false,
     "lembrete_enviado_em": "2026-12-04T20:13:15.570Z"
   },
-  "atualizado_em": "2027-01-01T18:41:28.727Z",
+  "atualizado_em": "2027-01-02T17:14:41.352Z",
   "ultima_rodada": {
-    "data": "2027-01-01T18:41:28.727Z",
+    "data": "2027-01-02T17:14:41.351Z",
     "sucesso": false,
     "etapa_falha": "Nao consegui buscar os dados do RBX/TelOS",
-    "run_url": "https://github.com/marizazzinternet-byte/depara-chip-surf/actions/runs/53182184514"
+    "run_url": "https://github.com/marizazzinternet-byte/depara-chip-surf/actions/runs/53330306494"
   },
   "correcoes": {
     "comparado_com_rodada_anterior": true,
